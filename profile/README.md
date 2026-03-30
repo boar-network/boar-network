@@ -9,9 +9,7 @@
     <tr>
       <td align="center" width="240">
         <br>
-        <b><font color="#06b6d4">4</font></b>
-        <br>
-        <sub>CONTINENTS</sub>
+        <img src="https://img.shields.io/badge/4-CONTINENTS-06b6d4?style=flat-square&labelColor=0c0c0e" alt="4 Continents"/>
         <br><br>
       </td>
       <td align="center" width="240">
@@ -34,22 +32,24 @@
 
 ---
 
-<h3 align="center">Products</h3>
+<div align="center"><h3>Products</h3></div>
 
+<div align="center">
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ Boar RPC &nbsp; <img src="https://img.shields.io/badge/LIVE-22c55e?style=flat-square&labelColor=0c0c0e" alt="LIVE"/></h4>
+      <h4>⚡ Boar RPC &nbsp; <img src="https://img.shields.io/badge/-LIVE-22c55e?style=flat-square" alt="LIVE"/></h4>
       <p>Enterprise-grade RPC endpoints with 99.9% uptime SLA, multi-region failover, and real-time analytics. Free tier available.</p>
       <a href="https://boar.network/rpc"><b>→ boar.network/rpc</b></a>
     </td>
     <td width="50%" valign="top">
-      <h4>◈ Boar Finance &nbsp; <img src="https://img.shields.io/badge/LIVE-22c55e?style=flat-square&labelColor=0c0c0e" alt="LIVE"/></h4>
+      <h4>◈ Boar Finance &nbsp; <img src="https://img.shields.io/badge/-LIVE-22c55e?style=flat-square" alt="LIVE"/></h4>
       <p>Non-custodial digital asset vaults with automated yield strategies. Auto-compounding. Only charges on generated yield.</p>
       <a href="https://boar.finance"><b>→ boar.finance</b></a>
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
