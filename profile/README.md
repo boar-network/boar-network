@@ -14,16 +14,12 @@
       </td>
       <td align="center" width="240">
         <br>
-        <b>2020</b>
-        <br>
-        <sub>FOUNDED</sub>
+        <img src="https://img.shields.io/badge/2020-FOUNDED-stone?style=flat-square&labelColor=0c0c0e&color=44403c" alt="Founded 2020"/>
         <br><br>
       </td>
       <td align="center" width="240">
         <br>
-        <b>24/7</b>
-        <br>
-        <sub>SUPPORT</sub>
+        <img src="https://img.shields.io/badge/24%2F7-SUPPORT-stone?style=flat-square&labelColor=0c0c0e&color=44403c" alt="24/7 Support"/>
         <br><br>
       </td>
     </tr>
