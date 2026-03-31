@@ -4,30 +4,6 @@
 
 <br>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="240">
-        <br>
-        <img src="https://img.shields.io/badge/4-CONTINENTS-06b6d4?style=flat-square&labelColor=0c0c0e" alt="4 Continents"/>
-        <br><br>
-      </td>
-      <td align="center" width="240">
-        <br>
-        <img src="https://img.shields.io/badge/2020-FOUNDED-stone?style=flat-square&labelColor=0c0c0e&color=44403c" alt="Founded 2020"/>
-        <br><br>
-      </td>
-      <td align="center" width="240">
-        <br>
-        <img src="https://img.shields.io/badge/24%2F7-SUPPORT-stone?style=flat-square&labelColor=0c0c0e&color=44403c" alt="24/7 Support"/>
-        <br><br>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
 <div align="center"><h3>Products</h3></div>
 
 <div align="center">
@@ -57,18 +33,6 @@ curl https://{network}.boar.network/{API_KEY} \
   -X POST -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","method":"eth_blockNumber","id":1}'
 ```
-
----
-
-<div align="center">
-  <h3>Open Source</h3>
-  <p>
-    <code>boar-mcp</code> &nbsp;·&nbsp;
-    <code>boar-examples</code> &nbsp;·&nbsp;
-    <code>boar-docs</code>
-    &nbsp;— coming soon
-  </p>
-</div>
 
 ---
 
